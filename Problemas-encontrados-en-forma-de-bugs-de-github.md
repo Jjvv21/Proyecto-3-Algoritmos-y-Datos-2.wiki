@@ -1,0 +1,1 @@
+* No se encontró incoveniente alguna al utilizar la plataforma github para el control de versiones y el manejo del proyecto.
