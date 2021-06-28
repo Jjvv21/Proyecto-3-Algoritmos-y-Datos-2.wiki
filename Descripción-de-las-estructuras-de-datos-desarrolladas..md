@@ -1,1 +1,3 @@
-*
+## Algoritmo de huffman: 
+
+## Paridad: Consiste en añadir un bit de más a la cadena que queremos enviar, y que nos indicará si el número de unos (bits puestos a 1) es par o es impar. Si es par incluiremos este bit con el valor = 0, y si no es así, lo incluiremos con valor = 1. Se utiliza para retomar información cuando una parte de esta ha sido dañada o simplemente no existe dejando parte de la estructura binaria del archivo incompleta. 
