@@ -1,1 +1,1 @@
-Welcome to the Proyecto-3-Algoritmos-y-Datos-2 wiki!
+Sobre este proyecto se buscará desarollar un programa el cual es similar a una base de datos NoSQL, se almacenara metada y libros que posteriormente serán revisados por el usuario, el mismo se encuentra construido mediante una arquitectura distribuida llamada “Shared Disk Architecture”.
